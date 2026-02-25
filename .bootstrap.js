@@ -77,7 +77,10 @@ function updateWranglerJsonc() {
 }
 
 function runSetupCommands() {
-    const commands = [];
+    const commands = [
+    "bun add react-countup@^6.5.3",
+    "bun add react-intersection-observer@^9.5.3"
+];
     
     if (commands.length === 0) {
         console.log('⊘ No setup commands to run');
