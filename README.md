@@ -1,6 +1,6 @@
 # Nexusflow News Engine
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Amin-Karimi-CA/nexusflow-ai-news-command-center)
 
 A modern full-stack news engine application built with React, Tailwind CSS, and Shadcn/UI, powered by Cloudflare Workers for the backend API and Cloudflare Pages for the frontend. Features a responsive design, dark/light theme support, integrated sidebar layout, and extensible API routes via Hono.
 
@@ -104,7 +104,7 @@ bun deploy
 
 This builds the frontend assets and deploys the Worker via Wrangler.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Amin-Karimi-CA/nexusflow-ai-news-command-center)
 
 ### Manual Deployment Steps
 
